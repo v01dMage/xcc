@@ -1,0 +1,3 @@
+# Sovereign Grotto Spatial Room Manifest (index.fml)
+# Format: filename: x, y, z[, qx, qy, qz, qw, scale, color, shape]
+xcc: -9.5, 1.04, 9.31, -0.0178, 0.8508, 0.052, 0.5226
